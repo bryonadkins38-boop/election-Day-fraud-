@@ -1,0 +1,1 @@
+l local from Jacksonville Florida found a briefcase in Exxon parking lot in Alma Georgia back in 2021 that contained evidence of the look at the election fraud back in 2020 by members of Donald Trump's own cabinet and now the evidence has been found and everybody in the world is trying to get it
